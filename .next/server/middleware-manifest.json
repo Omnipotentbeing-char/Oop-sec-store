@@ -1,0 +1,33 @@
+{
+  "version": 3,
+  "middleware": {
+    "/": {
+      "files": [
+        "server/edge-instrumentation.js",
+        "server/edge-runtime-webpack.js",
+        "server/middleware.js"
+      ],
+      "name": "middleware",
+      "page": "/",
+      "matchers": [
+        {
+          "regexp": "^(?:\\/(_next\\/data\\/[^/]{1,}))?\\/monitoring\\/internal-status(\\.json)?[\\/#\\?]?$",
+          "originalSource": "/monitoring/internal-status"
+        }
+      ],
+      "wasm": [],
+      "assets": [],
+      "env": {
+        "__NEXT_BUILD_ID": "bhZ42f07RqDTe4CeH9Ozu",
+        "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "zftcPMtj7s0pM/jBsN6KWCexEIiuVlqx6JG8P2zvc+8=",
+        "__NEXT_PREVIEW_MODE_ID": "da811fd1e0716ac387e30c816cb831c2",
+        "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "6176dcb67a1891cd51b230f8cc52230ea622ba7687b0f607e6ac0bc490176ada",
+        "__NEXT_PREVIEW_MODE_SIGNING_KEY": "0efce7b692c8f612dc0ef278defdf6e5c4723b34243669bdb939eada2379cc91"
+      }
+    }
+  },
+  "functions": {},
+  "sortedMiddleware": [
+    "/"
+  ]
+}
